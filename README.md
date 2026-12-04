@@ -119,3 +119,7 @@ from [ovos-skill-fairytales](https://github.com/andlo/ovos-skill-fairytales).
 
 ## Tags
 #stories #fairytales #andersen #provider #wikisource
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
